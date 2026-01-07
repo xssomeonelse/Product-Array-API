@@ -93,15 +93,11 @@ def get_products():
     count = request.args.get('n', default=1, type=int)
     results = []
     
-    for _ in range(count):
+    for i in range(count):
         product_id = random.randint(10000, 20000)
         sku = str(random.randint(7500000000000, 7599999999999))
         name = random.choice(PRODUCT_NAMES)
-        price = round(random.uniform(10.0, 500.0), 2)
-        
-        # Random image from placeholder service
-        img_id = random.randint(1, 1000)
-        img_url = f"https://picsum.photos/id/{img_id}/240/300"
+        price = round(random.uniform(50.0, 500.0), 2)
         
         # Deep copy template
         obj = json.loads(json.dumps(BASE_TEMPLATE))
@@ -115,9 +111,20 @@ def get_products():
         obj["price_info"]["final_price"] = price
         obj["price_info"]["max_price"] = price
         obj["price_info"]["regular_price"] = price
+        
+        # Set special price for the first item
+        if i == 0:
+            special_price = round(price * 0.8, 2)
+            obj["price_info"]["special_price"] = special_price
+            obj["price_info"]["final_price"] = special_price
+            obj["price_info"]["formatted_prices"]["special_price"] = f"<span class=\"price\">${special_price:.2f}</span>"
+            obj["price_info"]["formatted_prices"]["final_price"] = f"<span class=\"price\">${special_price:.2f}</span>"
+            
         for k in obj["price_info"]["formatted_prices"]:
             if obj["price_info"]["formatted_prices"][k] is not None:
-                obj["price_info"]["formatted_prices"][k] = f"<span class=\"price\">${price:.2f}</span>"
+                # If we already set it for special/final in the first item, don't overwrite with regular price
+                if not (i == 0 and k in ["special_price", "final_price"]):
+                    obj["price_info"]["formatted_prices"][k] = f"<span class=\"price\">${price:.2f}</span>"
         
         # Update extension attributes
         obj["extension_attributes"]["sku"] = sku
