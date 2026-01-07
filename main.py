@@ -109,6 +109,7 @@ def get_products():
         obj["id"] = product_id
         obj["name"] = name
         obj["sku"] = sku
+        obj["url"] = "https://mcstaging.fahorro.com/paracetamol-500-mg-oral-20-tabletas-marca-del-ahorro.html"
         
         # Update price info
         obj["price_info"]["final_price"] = price
