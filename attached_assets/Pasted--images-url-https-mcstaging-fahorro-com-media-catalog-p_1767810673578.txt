@@ -1,0 +1,110 @@
+"images": [
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=240&height=300&canvas=240,300&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recently_viewed_products_grid_content_widget",
+                "height": 300,
+                "width": 240,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 240,
+                "resized_height": 300
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=270&height=340&canvas=270,340&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recently_viewed_products_list_content_widget",
+                "height": 340,
+                "width": 270,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 270,
+                "resized_height": 340
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=75&height=90&canvas=75,90&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recently_viewed_products_images_names_widget",
+                "height": 90,
+                "width": 75,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 75,
+                "resized_height": 90
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=240&height=300&canvas=240,300&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recently_compared_products_grid_content_widget",
+                "height": 300,
+                "width": 240,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 240,
+                "resized_height": 300
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=270&height=340&canvas=270,340&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recently_compared_products_list_content_widget",
+                "height": 340,
+                "width": 270,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 270,
+                "resized_height": 340
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=75&height=90&canvas=75,90&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recently_compared_products_images_names_widget",
+                "height": 90,
+                "width": 75,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 75,
+                "resized_height": 90
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=48&height=48&canvas=48,48&optimize=medium&fit=bounds&format=jpeg",
+                "code": "most_purchased_products_grid",
+                "height": 48,
+                "width": 48,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 48,
+                "resized_height": 48
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=240&height=300&canvas=240,300&optimize=medium&fit=bounds&format=jpeg",
+                "code": "prescriptions_content_grid",
+                "height": 300,
+                "width": 240,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 240,
+                "resized_height": 300
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=240&height=300&canvas=240,300&optimize=medium&fit=bounds&format=jpeg",
+                "code": "product_recommendations_popup_content_widget_grid",
+                "height": 300,
+                "width": 240,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 240,
+                "resized_height": 300
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=140&height=140&canvas=140,140&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recommended_related_products_list",
+                "height": 140,
+                "width": 140,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 140,
+                "resized_height": 140
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=140&height=140&canvas=140,140&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recommended_upsell_products_list",
+                "height": 140,
+                "width": 140,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 140,
+                "resized_height": 140
+            },
+            {
+                "url": "https://mcstaging.fahorro.com/media/catalog/product/7/5/7502223709225_1.png?width=140&height=140&canvas=140,140&optimize=medium&fit=bounds&format=jpeg",
+                "code": "recommended_products_home_list",
+                "height": 140,
+                "width": 140,
+                "label": "Paracetamol 500 mg Oral 20 tabletas Marca del Ahorro",
+                "resized_width": 140,
+                "resized_height": 140
+            }
+        ],
